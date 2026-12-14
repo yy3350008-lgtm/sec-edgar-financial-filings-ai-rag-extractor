@@ -1,0 +1,24 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-edgar-financial-filings-ai-rag-extractor",
+  "title": "SEC EDGAR 10-K, 10-Q & 8-K Filings, XBRL & AI RAG Chunker",
+  "description": "Zero-browser SEC EDGAR 10-K, 10-Q, 8-K & Form 4 financial filings extractor, normalized US-GAAP XBRL fundamental metrics parser, and Item-aware Markdown/MCP RAG chunker for AI financial analysts, hedge funds, and equity research workflows.",
+  "version": "0.0",
+  "buildTag": "latest",
+  "categories": [
+    "AI",
+    "BUSINESS",
+    "FINANCE",
+    "DEVELOPER_TOOLS"
+  ],
+  "minMemoryMbytes": 128,
+  "defaultMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

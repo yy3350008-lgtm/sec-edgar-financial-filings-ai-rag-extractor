@@ -1,0 +1,26 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SEC EDGAR 10-K, 10-Q & 8-K Filings, XBRL & AI RAG Chunker Output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "SEC Filings, US-GAAP XBRL Metrics & Item-Aware RAG Chunks Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "financialBriefing": {
+      "type": "string",
+      "title": "Executive Equity & SEC Filing Briefing (SEC_FINANCIAL_BRIEFING.md)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/SEC_FINANCIAL_BRIEFING.md"
+    },
+    "xbrlMatrix": {
+      "type": "string",
+      "title": "Normalized US-GAAP XBRL Fundamentals Matrix (XBRL_FUNDAMENTALS_MATRIX.json)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/XBRL_FUNDAMENTALS_MATRIX.json"
+    },
+    "billingTelemetry": {
+      "type": "string",
+      "title": "Pay-Per-Event Billing Telemetry (BILLING_TELEMETRY.json)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/BILLING_TELEMETRY.json"
+    }
+  }
+}

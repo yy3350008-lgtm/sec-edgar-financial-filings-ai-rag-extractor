@@ -1,0 +1,93 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "SEC EDGAR Filings, US-GAAP XBRL Metrics & Item-Aware RAG Chunks",
+      "transformation": {
+        "fields": [
+          "ticker",
+          "companyName",
+          "formType",
+          "filingDate",
+          "reportDate",
+          "secItemSection",
+          "revenueUsd",
+          "revenueYoyPct",
+          "netIncomeUsd",
+          "operatingMarginPct",
+          "dilutedEps",
+          "chunkIndex",
+          "estimatedTokens",
+          "markdownChunk",
+          "filingUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "ticker": {
+            "label": "Ticker",
+            "format": "text"
+          },
+          "companyName": {
+            "label": "Registrant",
+            "format": "text"
+          },
+          "formType": {
+            "label": "Form",
+            "format": "text"
+          },
+          "filingDate": {
+            "label": "Filed Date",
+            "format": "text"
+          },
+          "reportDate": {
+            "label": "Period End",
+            "format": "text"
+          },
+          "secItemSection": {
+            "label": "SEC Item / Section",
+            "format": "text"
+          },
+          "revenueUsd": {
+            "label": "Latest Revenue (USD)",
+            "format": "number"
+          },
+          "revenueYoyPct": {
+            "label": "Rev YoY (%)",
+            "format": "number"
+          },
+          "netIncomeUsd": {
+            "label": "Net Income (USD)",
+            "format": "number"
+          },
+          "operatingMarginPct": {
+            "label": "Op Margin (%)",
+            "format": "number"
+          },
+          "dilutedEps": {
+            "label": "Diluted EPS",
+            "format": "number"
+          },
+          "chunkIndex": {
+            "label": "Chunk #",
+            "format": "number"
+          },
+          "estimatedTokens": {
+            "label": "Est. Tokens",
+            "format": "number"
+          },
+          "markdownChunk": {
+            "label": "Clean RAG Markdown",
+            "format": "text"
+          },
+          "filingUrl": {
+            "label": "SEC EDGAR Document",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

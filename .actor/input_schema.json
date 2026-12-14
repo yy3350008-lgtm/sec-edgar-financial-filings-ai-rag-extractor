@@ -1,0 +1,85 @@
+{
+  "title": "SEC EDGAR 10-K, 10-Q & 8-K Filings, XBRL & AI RAG Chunker Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "tickersOrCiks": {
+      "title": "Tickers or 10-Digit SEC CIKs",
+      "type": "array",
+      "description": "List of US public stock tickers (e.g., NVDA, AAPL, MSFT, TSLA) or SEC CIK numbers (e.g., 0001045810).",
+      "editor": "stringList",
+      "default": [
+        "NVDA",
+        "AAPL",
+        "MSFT"
+      ],
+      "prefill": [
+        "NVDA",
+        "AAPL",
+        "MSFT"
+      ]
+    },
+    "formTypes": {
+      "title": "SEC Form Types to Extract",
+      "type": "array",
+      "description": "Filter filings by SEC form code (e.g., 10-K, 10-Q, 8-K, DEF 14A, 20-F, S-1, 4). Leave empty to extract all recent forms.",
+      "editor": "stringList",
+      "default": [
+        "10-K",
+        "10-Q",
+        "8-K"
+      ],
+      "prefill": [
+        "10-K",
+        "10-Q",
+        "8-K"
+      ]
+    },
+    "maxFilingsPerCompany": {
+      "title": "Max Recent Filings per Company",
+      "type": "integer",
+      "description": "Maximum number of matching recent SEC filings to extract per company.",
+      "default": 2,
+      "minimum": 1,
+      "maximum": 25
+    },
+    "includeXbrlFinancials": {
+      "title": "Include Normalized US-GAAP XBRL Financials",
+      "type": "boolean",
+      "description": "Fetch and normalize official SEC XBRL companyfacts (Revenue, YoY Growth %, Net Income, Operating Margin %, Cash, Total Assets, Liabilities, Diluted EPS).",
+      "default": true
+    },
+    "extractFilingMarkdownChunks": {
+      "title": "Extract Item-Aware Markdown RAG Chunks",
+      "type": "boolean",
+      "description": "Download each primary filing document, strip hidden iXBRL header bloat, detect SEC Items (Item 1A Risk Factors, Item 7 MD&A, Item 2.02 Earnings), and emit vector-ready RAG chunks.",
+      "default": true
+    },
+    "maxChunksPerFiling": {
+      "title": "Max RAG Chunks per Filing",
+      "type": "integer",
+      "description": "Maximum number of prioritized Item-aware Markdown chunks emitted per filing.",
+      "default": 4,
+      "minimum": 1,
+      "maximum": 40
+    },
+    "chunkMaxChars": {
+      "title": "Chunk Max Characters",
+      "type": "integer",
+      "description": "Target maximum character length per RAG chunk (~450-600 tokens).",
+      "default": 2200,
+      "minimum": 500,
+      "maximum": 8000
+    },
+    "secUserAgent": {
+      "title": "SEC Compliant User-Agent Header",
+      "type": "string",
+      "description": "Custom SEC EDGAR Fair-Access User-Agent (SampleCompanyName AdminContact@domain.com).",
+      "editor": "textfield",
+      "default": "Quant FinTech Research Pipeline ops@zeitgeist-analytics.org"
+    }
+  },
+  "required": [
+    "tickersOrCiks"
+  ]
+}

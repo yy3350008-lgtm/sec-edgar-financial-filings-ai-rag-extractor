@@ -1,0 +1,17 @@
+{
+  "sec-filing-extracted": {
+    "eventTitle": "SEC EDGAR Filing Extracted & Structured",
+    "eventDescription": "Charged per official SEC EDGAR filing (10-K, 10-Q, 8-K, DEF 14A, Form 4, etc.) resolved, downloaded, cleaned of iXBRL noise, and structured ($5.00 per 1,000 filings).",
+    "eventPriceUsd": 0.005
+  },
+  "xbrl-financials-enriched": {
+    "eventTitle": "US-GAAP XBRL Company Financial Snapshot Enriched",
+    "eventDescription": "Charged per public company enriched with normalized US-GAAP XBRL fundamentals (Revenue, YoY Growth, Net Income, Operating Margin, Cash, Assets, Liabilities, Diluted EPS) ($5.00 per 1,000 companies).",
+    "eventPriceUsd": 0.005
+  },
+  "rag-section-chunk-emitted": {
+    "eventTitle": "Item-Aware SEC Markdown & MCP Vector Chunk Emitted",
+    "eventDescription": "Charged per Item-tagged (Risk Factors, MD&A, Results of Operations) Markdown RAG chunk with SHA-256 vector ID and MCP sec:// URI ($1.00 per 1,000 chunks).",
+    "eventPriceUsd": 0.001
+  }
+}
