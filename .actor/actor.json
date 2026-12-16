@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "sec-edgar-financial-filings-ai-rag-extractor",
-  "title": "SEC EDGAR 10-K, 10-Q & 8-K Filings, XBRL & AI RAG Chunker",
-  "description": "Zero-browser SEC EDGAR 10-K, 10-Q, 8-K & Form 4 financial filings extractor, normalized US-GAAP XBRL fundamental metrics parser, and Item-aware Markdown/MCP RAG chunker for AI financial analysts, hedge funds, and equity research workflows.",
+  "title": "SEC EDGAR 10-K, 10-Q & 8-K Filings, XBRL & AI RAG Scraper",
+  "description": "Extract official SEC EDGAR 10-K, 10-Q & 8-K filings, normalized US-GAAP XBRL metrics (Revenue, Net Income, Cash, Debt, EPS) & Item-aware AI RAG Markdown chunks by ticker or CIK ($3/1K).",
   "version": "0.0",
   "buildTag": "latest",
   "categories": [
