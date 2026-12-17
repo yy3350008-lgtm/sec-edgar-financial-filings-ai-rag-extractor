@@ -2,6 +2,8 @@
 
 Extract **official SEC EDGAR `10-K`, `10-Q`, `8-K` & `DEF 14A` filings, normalized US-GAAP XBRL financial metrics (Revenue, YoY %, Net Income, Operating Margin, Cash, Debt, Diluted EPS), and iXBRL-stripped Item-aware Markdown RAG chunks** by ticker or CIK at **$3.00 per 1,000 chunks** (**zero headless browser**).
 
+> **Free Tier & Zero-Key Local CLI**: Apify's **$5.00/mo free Starter credit** extracts **1,000 official SEC 10-K/10-Q/8-K filings/month** (the prefilled AAPL/NVDA 1-Click test costs **~$0.02**). Need a single ticker inside Claude Code or Cursor with zero API key? Run `uvx sec-edgar-arxiv-rag-mcp` (`v0.2.1` on Official MCP Registry), then batch-index full portfolios here on Apify Cloud.
+
 > **Zero-Config 1-Click Test**: Click **Start** with the default `NVDA`, `AAPL`, and `MSFT` tickers to resolve SEC CIKs, normalize US-GAAP XBRL fundamentals, and extract clean `Item 1A` / `Item 7` Markdown RAG chunks + `EXECUTIVE_FINANCIAL_BRIEFING.md` in seconds.
 
 ## Real Output Sample (Dataset Row + Preview Table)
@@ -118,4 +120,9 @@ for filing in client.dataset(run["defaultDatasetId"]).iterate_items():
     }
   }
 }
+```
+
+### 1-Command Claude Code CLI Setup
+```bash
+claude mcp add --transport sse apify-sec-edgar-financial-filings-ai-rag-extractor "https://mcp.apify.com/sse?actors=ponderable_zeitgeist/sec-edgar-financial-filings-ai-rag-extractor" --header "Authorization: Bearer YOUR_APIFY_API_TOKEN"
 ```
