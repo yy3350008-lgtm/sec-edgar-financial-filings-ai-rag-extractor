@@ -1,6 +1,6 @@
-# SEC EDGAR 10-K, 10-Q & 8-K Filings, XBRL & AI RAG Scraper
+# SEC EDGAR 10-K, 10-Q, 8-K & XBRL Financial Scraper
 
-Extract **official SEC EDGAR `10-K`, `10-Q`, `8-K` & `DEF 14A` filings, normalized US-GAAP XBRL financial metrics (Revenue, YoY %, Net Income, Operating Margin, Cash, Debt, Diluted EPS), and iXBRL-stripped Item-aware Markdown RAG chunks** by ticker or CIK at **$3.00 per 1,000 chunks** (**zero headless browser**).
+Extract **official SEC EDGAR `10-K`, `10-Q`, `8-K` & `DEF 14A` filings, normalized US-GAAP XBRL financial metrics (Revenue, YoY %, Net Income, Operating Margin, Cash, Debt, Diluted EPS), and iXBRL-stripped Item-aware Markdown RAG chunks** by ticker or CIK at **$5.00 per 1,000 SEC filings** (`+$1.00/1K` Item-tagged RAG chunks) (**zero headless browser**).
 
 > **Free Tier & Zero-Key Local CLI**: Apify's **$5.00/mo free Starter credit** extracts **1,000 official SEC 10-K/10-Q/8-K filings/month** (the prefilled AAPL/NVDA 1-Click test costs **~$0.02**). Need a single ticker inside Claude Code or Cursor with zero API key? Run `uvx sec-edgar-arxiv-rag-mcp` (`v0.2.1` on Official MCP Registry), then batch-index full portfolios here on Apify Cloud.
 
@@ -46,37 +46,6 @@ Extract **official SEC EDGAR `10-K`, `10-Q`, `8-K` & `DEF 14A` filings, normaliz
 - **AI Equity Research & Hedge Fund RAG**: Query `Item 1A Risk Factors` and `Item 7 MD&A` across entire sector peer groups without hallucinated financials.
 - **Earnings & Material Event Monitoring (`8-K`)**: Stream real-time `8-K` corporate events and normalized XBRL fundamentals into quantitative dashboards or Slack/Telegram alerts.
 - **Financial MCP Agents in Claude, Cursor & LangGraph**: Give AI analysts grounded access to audited SEC filings alongside exact XBRL accounting ratios.
-
-## Sample Output
-```json
-{
-  "ticker": "AAPL",
-  "cik": "0000320193",
-  "companyName": "Apple Inc.",
-  "formType": "10-K",
-  "filingDate": "2026-11-01",
-  "accessionNumber": "0000320193-26-000109",
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000109/aapl-20260926.htm",
-  "xbrlFinancials": {
-    "revenueUsd": 412850000000,
-    "revenueYoYPct": 5.6,
-    "netIncomeUsd": 104210000000,
-    "operatingMarginPct": 31.8,
-    "cashAndEquivalentsUsd": 65170000000,
-    "dilutedEpsUsd": 6.84
-  },
-  "ragChunks": [
-    {
-      "chunkIndex": 0,
-      "secItemSection": "Item 7. Management's Discussion and Analysis",
-      "mcpUri": "sec://0000320193/0000320193-26-000109#chunk-0",
-      "sha256VectorId": "4e81c9b02a17f6d4c3e91a50b28d7f11",
-      "estimatedTokens": 510,
-      "markdown": "## Item 7. Management's Discussion and Analysis\nFiscal 2026 total net sales increased 5.6% year-over-year driven by Services growth..."
-    }
-  ]
-}
-```
 
 ## Transparent Pay-Per-Event (PPE) Pricing
 
